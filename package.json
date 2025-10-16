@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-attack-panel",
+  "version": "1.0.0",
+  "description": "WhatsApp Attack Panel",
+  "scripts": {
+    "build": "mkdir -p public && echo 'Building static site'",
+    "dev": "echo 'This is a static site'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
